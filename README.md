@@ -16,6 +16,9 @@ Install via pnpm:
 pnpm add one-agent
 ```
 
+> [!NOTE]
+> If you are in a **monorepo workspace**, use the `-w` flag: `pnpm add one-agent -w`
+
 ## Quick Start
 
 Initialize the project:
