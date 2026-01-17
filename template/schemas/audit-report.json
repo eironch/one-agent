@@ -1,0 +1,22 @@
+﻿{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Agent Audit Report",
+  "type": "object",
+  "properties": {
+    "findings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "file": { "type": "string" },
+          "line": { "type": "integer" },
+          "issue": { "type": "string" },
+          "severity": { "enum": ["Low", "Medium", "High", "Critical"] },
+          "recommendation": { "type": "string" }
+        },
+        "required": ["file", "issue", "severity"]
+      }
+    }
+  },
+  "required": ["findings"]
+}

@@ -1,0 +1,6 @@
+
+--- SPY SESSION START: 2026-01-17T05:16:00.330Z ---
+Command: echo 'Diagnostic Log Test' && echo 'Error: Simulated failure' >&2 
+
+'Diagnostic Log Test' 
+'Error: Simulated failure' 

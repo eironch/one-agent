@@ -1,0 +1,28 @@
+{
+  "name": "one-agent",
+  "version": "1.0.0",
+  "description": "Project-agnostic AI agent orchestrator",
+  "bin": {
+    "one-agent": "./bin/one-agent.js"
+  },
+  "main": "bin/one-agent.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "ai",
+    "agent",
+    "coding",
+    "automation",
+    "debug"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "chokidar": "^3.5.3",
+    "execa": "^5.1.1",
+    "chalk": "^4.1.2",
+    "log-symbols": "^4.1.0",
+    "fs-extra": "^11.1.1"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "project_root": "../../../",
+  "exclude_dirs": [
+    ".git",
+    "node_modules",
+    ".expo",
+    "dist",
+    "assets",
+    "illustrations",
+    ".agent/memory",
+    ".agent/brain"
+  ],
+  "file_extensions": [".ts", ".tsx", ".js", ".jsx", ".md", ".json", ".css"],
+  "model": "gemini-3-flash-preview"
+}
